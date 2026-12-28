@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="インクリメンタラーの全96カードをレアリティ別に掲載した日本語・英語・簡体字中国語のカード図鑑。">
+<title>インクリメンタラー カード図鑑</title>
+<link rel="icon" href="art/logo.png">
+<link rel="stylesheet" href="style.css?v=0.2.0">
+<script defer src="cards.js?v=0.2.0"></script>
+<script defer src="tooltips.js?v=0.2.0"></script>
+<script defer src="app.js?v=0.2.0"></script>
+</head>
+<body>
+<header class="masthead"><div class="frame masthead-inner">
+  <a class="brand" href="#top"><img src="art/logo.png" alt="" width="34" height="34"><span>INCREMENTALER</span></a>
+  <div class="segmented" id="languages" aria-label="表示言語">
+    <button type="button" data-lang="ja" lang="ja" aria-pressed="true">日本語</button>
+    <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+    <button type="button" data-lang="zh" lang="zh-Hans" aria-pressed="false">简体中文</button>
+  </div>
+</div></header>
+<section class="hero" id="top"><div class="frame hero-inner">
+  <p class="eyebrow">SLAY THE SPIRE 2 MOD · BETA</p>
+  <h1 id="title">カード図鑑</h1>
+  <p class="subtitle" id="subtitle">インクリメンタラーの全96カードをレアリティ別に探す。</p>
+</div></section>
+<div class="controls-shell"><div class="frame controls">
+    <nav id="categories" aria-label="レアリティ"></nav>
+    <label class="toggle"><input type="checkbox" id="upgrade"><span id="upgrade-label">強化後を表示</span></label>
+</div></div>
+<main class="frame" id="main">
+  <div id="catalog"></div>
+  <noscript>カード一覧の表示には JavaScript が必要です。 JavaScript is required to display the catalog. 请启用 JavaScript 查看卡牌图鉴。</noscript>
+</main>
+<footer class="frame footer"><span>INCREMENTALER</span><a href="#top" id="back">ページ上部へ</a></footer>
+</body>
+</html>
