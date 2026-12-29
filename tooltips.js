@@ -18,9 +18,12 @@ globalThis.incrementalerTooltips = {
     "LOOSE_CHANGE": [
       "VEIN"
     ],
-    "CASH_PAYMENT": [],
+    "CASH_PAYMENT": [
+      "VIGOR"
+    ],
     "TRAINING_PLAN": [
-      "UPGRADES"
+      "UPGRADES",
+      "VIGOR"
     ],
     "HOLD_THE_LINE": [],
     "DUST_CLOUD": [],
@@ -109,7 +112,8 @@ globalThis.incrementalerTooltips = {
     ],
     "CLOCK_IN": [],
     "RESIDUAL_HEAT": [
-      "RIG"
+      "RIG",
+      "VIGOR"
     ],
     "MINING_KNOCK": [
       "RIG"
@@ -141,7 +145,9 @@ globalThis.incrementalerTooltips = {
     "MAINTENANCE_CREW": [],
     "SHUTDOWN_ORDER": [],
     "INSTALLMENTS": [],
-    "ADAPTATION": [],
+    "ADAPTATION": [
+      "VIGOR"
+    ],
     "SUCCESS_FEE": [
       "VEIN"
     ],
@@ -185,7 +191,8 @@ globalThis.incrementalerTooltips = {
     ],
     "GRADUATION": [],
     "FINAL_PROCESS": [
-      "FACTORY"
+      "FACTORY",
+      "VIGOR"
     ],
     "UNLIMITED_LIABILITY": [],
     "EVACUATION_DRILL": [],
@@ -241,6 +248,10 @@ globalThis.incrementalerTooltips = {
       "EQUIPMENT": {
         "title": "設備",
         "description": "[gold]採掘機[/gold]と[gold]工場[/gold]の総称。\n消費した[gold]設備[/gold]もこのターンに作った台数に含める。"
+      },
+      "VIGOR": {
+        "title": "活力",
+        "description": "[gold]活力[/gold]の増加分は最初の一撃にも、条件を満たして発生する追加の一撃にも適用される。\n[gold]活力[/gold]を消費するのは、このアタック1枚につき1回。"
       }
     },
     "en": {
@@ -271,6 +282,10 @@ globalThis.incrementalerTooltips = {
       "EQUIPMENT": {
         "title": "Equipment",
         "description": "[gold]Mining Rigs[/gold] and [gold]Factories[/gold]. Consumed [gold]equipment[/gold] still counts toward the amount built this turn."
+      },
+      "VIGOR": {
+        "title": "Vigor",
+        "description": "[gold]Vigor[/gold] increases the damage of the first hit and every additional hit that triggers.\nThis Attack consumes [gold]Vigor[/gold] only once."
       }
     },
     "zh": {
@@ -301,6 +316,10 @@ globalThis.incrementalerTooltips = {
       "EQUIPMENT": {
         "title": "设备",
         "description": "[gold]采矿机[/gold]和[gold]工厂[/gold]的统称。\n已消耗的[gold]设备[/gold]仍计入本回合建造的设备总数。"
+      },
+      "VIGOR": {
+        "title": "活力",
+        "description": "[gold]活力[/gold]的伤害加成对第一击和满足条件后触发的每一击都生效。\n打出这张攻击牌只消耗一次[gold]活力[/gold]。"
       }
     }
   }

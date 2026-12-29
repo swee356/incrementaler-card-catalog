@@ -163,7 +163,7 @@ function render() {
         const keywords=showUpgrade?card.upgradedKeywords:card.keywords;
         return `<article class="card" data-card-id="${card.id}">
           <div class="portrait ${rarity==='Ancient'?'ancient':''}">
-            <img loading="lazy" decoding="async" alt="" src="art/${card.image}?v=0.2.0">
+            <img loading="lazy" decoding="async" alt="" src="art/${card.image}?v=0.3.1">
             <span class="cost" aria-label="${ui.energy} ${cost}">${cost}</span>
           </div>
           <div class="card-body">
